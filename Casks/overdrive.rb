@@ -1,6 +1,6 @@
 cask "overdrive" do
-  version "1.0.77"
-  sha256 "a1b5689df80a13f51f2eebc19d9f1105392637bcde2217a28990a2f5413f9058"
+  version "1.0.78"
+  sha256 "996ac0b5e4b8d8ecf17dc6871e725e8ec30abda3bcfd79255ab913dfa3eeae46"
 
   url "https://github.com/skhaz/overdrive/releases/download/v#{version}/Overdrive.zip"
   name "Overdrive"
